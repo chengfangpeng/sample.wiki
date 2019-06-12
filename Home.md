@@ -26,6 +26,14 @@ sudo apt-get install -y postfix
 因为我们使用的是ubuntu14.04,使用最新的gitlab包安装会有兼容问题.
 
 
+#### 安装
+
+```
+sudo dpkg -i gitlab-ce_7.14.3-ce.1_amd64.deb
+
+```
+
+
 #### gitlab配置
 
 ```
